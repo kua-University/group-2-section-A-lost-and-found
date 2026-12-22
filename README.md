@@ -25,3 +25,20 @@ We use Scrum and work as two teams.
 | Abdulfetta Fedlu (0019/18)  | Product Owner, Developer | Team 2 |
 | Abdisa Mebratu (0015/18)    | Developer                | Team 2 |
 
+## Workflow
+| Column | Meaning |
+|---|---|
+| Backlog | All planned stories not yet in the Sprint |
+| Sprint To-Do | Stories selected for this Sprint |
+| In Progress | Being worked on in a feature branch |
+| In Review | Pull Request waiting for a teammate's review |
+| Done | Reviewed, merged into `main` and issue closed |
+
+## Sprint 1 Progress
+**Sprint Goal:** Users can report lost and found items.
+
+| Status | Stories |
+|---|---|
+| Done | #1 Report a lost item, #2 Report a found item |
+| Sprint To-Do | #3 Search items, #4 User login |
+| Backlog | #5 Claim an item, #6 Review claims |
