@@ -25,6 +25,3 @@ We use Scrum and work as two teams.
 | Abdulfetta Fedlu (0019/18)  | Product Owner, Developer | Team 2 |
 | Abdisa Mebratu (0015/18)    | Developer                | Team 2 |
 
-## Important Note
-No real code was implemented, because we considered this assignment to be a practice on Scrum guides, instead of functional code implementation.
-
