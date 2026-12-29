@@ -4,8 +4,8 @@ The individual works are found on each student`s repo. The lab reports for the s
 The individual repos are at:
 1. Abdurezak Anwar (0024/18): https://github.com/kua-University/abdurezak_anwar_labact2/
 2. Abel Ansa (0034/18): https://github.com/abelansa799/my-first-repo/
-3. Abdulfetta Fedlu (0019/18): https://github.com/kua-University/Abdulfetta-Fedlu-repo/tree/main/Assignment_3
-4. Abdisa Mebratu (0015/18): https://github.com/kua-University/Abdisa-Mebratu-repo.git
+3. Abdulfetta Fedlu (0019/18): https://github.com/kua-University/Abdulfetta-Fedlu-repo/
+4. Abdisa Mebratu (0015/18): https://github.com/kua-University/Abdisa-Mebratu-repo/
 5. Adoniyas Alemayehu (0104/18):
 
 # Campus Lost and Found System
