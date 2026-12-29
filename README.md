@@ -43,8 +43,8 @@ We use Scrum and work as two teams.
 | Sprint To-Do | #3 Search items, #4 User login |
 | Backlog | #5 Claim an item, #6 Review claims |
 
-## Lab Act 2: Version Control, SDLC Tools and Agile Methodology
-# Team Members' Repositories
+# Lab Act 2: Version Control, SDLC Tools and Agile Methodology
+## Team Members' Repositories
 
 | No. | Team Member | GitHub Repository |
 |---|---|---|
