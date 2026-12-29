@@ -63,7 +63,7 @@ We use Scrum and work as two teams.
 |---|---|---|
 | 1 | Abdurezak Anwar | https://github.com/kua-University/abdurezak_anwar_labact2 |
 | 2 | Abdulfetta Fedlu | [Repository](TEAMMATE_2_REPO_LINK) |
-| 3 | Abel Ansa | https://github.com/abelansa799/my-first-repo |
+| 3 | Abel Ansa | https://github.com/kua-University/Abel-Ansa-repo |
 | 4 | Adoniyas Alemayehu | [Repository](TEAMMATE_4_REPO_LINK) |
 | 5 | Abdisa Mebratu | [Repository](TEAMMATE_5_REPO_LINK) |
 
