@@ -6,7 +6,7 @@ The individual repos are at:
 2. Abel Ansa (0034/18): https://github.com/kua-University/Abel-Ansa-repo
 3. Abdulfetta Fedlu (0019/18): https://github.com/kua-University/Abdulfetta-Fedlu-repo/
 4. Abdisa Mebratu (0015/18): https://github.com/kua-University/Abdisa-Mebratu-repo/
-5. Adoniyas Alemayehu (0104/18):
+5. Adoniyas Alemayehu (0104/18): https://github.com/adonialemayehu27-dev/AASTU-Software-Engineering-Lab
 
 # The User Stories
 The user stories are found in each user's repository.
