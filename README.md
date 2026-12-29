@@ -8,7 +8,10 @@ The individual repos are at:
 4. Abdisa Mebratu (0015/18): https://github.com/kua-University/Abdisa-Mebratu-repo/
 5. Adoniyas Alemayehu (0104/18):
 
-# Campus Lost and Found System
+# The User Stories
+The user stories are found in each user's repository.
+
+# Campus Lost and Found System (Last week's assignment)
 
 ## Product Goal
 Help students and staff report, find and recover lost items on campus.
