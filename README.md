@@ -50,7 +50,7 @@ We use Scrum and work as two teams.
 |---|---|---|
 | 1 | Abdurezak Anwar | [Your repository](YOUR_REPO_LINK) |
 | 2 | Abdulfetta Fedlu | [Repository](TEAMMATE_2_REPO_LINK) |
-| 3 | Abel Ansa | [Repository](TEAMMATE_3_REPO_LINK) |
+| 3 | Abel Ansa | [Repository](https://github.com/abelansa799/my-first-repo) |
 | 4 | Adoniyas Alemayehu | [Repository](TEAMMATE_4_REPO_LINK) |
 | 5 | Abdisa Mebratu | [Repository](TEAMMATE_5_REPO_LINK) |
 
