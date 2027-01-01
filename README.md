@@ -56,15 +56,4 @@ We use Scrum and work as two teams.
 | Sprint To-Do | #3 Search items, #4 User login |
 | Backlog | #5 Claim an item, #6 Review claims |
 
-# Lab Act 2: Version Control, SDLC Tools and Agile Methodology
-## Team Members' Repositories
-
-| No. | Team Member | GitHub Repository |
-|---|---|---|
-| 1 | Abdurezak Anwar | https://github.com/kua-University/abdurezak_anwar_labact2 |
-| 2 | Abdulfetta Fedlu | [Repository](TEAMMATE_2_REPO_LINK) |
-| 3 | Abel Ansa | https://github.com/kua-University/Abel-Ansa-repo |
-| 4 | Adoniyas Alemayehu | [Repository](TEAMMATE_4_REPO_LINK) |
-| 5 | Abdisa Mebratu | [Repository](TEAMMATE_5_REPO_LINK) |
-
 
